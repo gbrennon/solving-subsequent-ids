@@ -1,0 +1,27 @@
+[
+  {
+    "id": "019bc396-56e1-773c-8a73-3990248bf0cb",
+    "email": "user@example.com",
+    "password": "securepassword123"
+  },
+  {
+    "id": "019bc394-7dd1-735a-b674-279bd8c0e40c",
+    "email": "user@example.com",
+    "password": "securepassword123"
+  },
+  {
+    "id": "019bc395-3848-74ae-b12f-912e1cc36998",
+    "email": "john@email.com",
+    "password": "12345678"
+  },
+  {
+    "id": "019bc396-8b90-7181-a499-ff056e2c8b95",
+    "email": "demo@email.com",
+    "password": "12345678"
+  },
+  {
+    "id": "019bc397-5899-72c5-af0c-0b6e07f738ac",
+    "email": "p@a.com",
+    "password": "12345678Ab"
+  }
+]

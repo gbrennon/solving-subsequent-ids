@@ -1,0 +1,5 @@
+Security issues with sequential IDs in web applications allow attackers to enumerate users, identify admin accounts, perform brute-force attacks, and gain insights into system growth patterns. Traditional integer IDs (1, 2, 3...) are predictable and expose sensitive information.
+
+This project solves these vulnerabilities using TypeScript's strong typing to implement a secure architecture. TypeScript enforces Value Objects for critical data like Email and Password, preventing primitive obsession and ensuring proper validation at compile time.
+
+The core security improvement replaces sequential IDs with UUIDv7 (time-based UUIDs). UUIDv7 provides cryptographically secure, unpredictable identifiers that maintain chronological order for database efficiency while eliminating enumeration risks. This solution ensures no predictable patterns exist for attackers, prevents admin user identification at fixed positions, stops brute-force attacks, and removes information leakage about user count and system growth. The combination of TypeScript's type safety and UUIDv7 creates a robust defense against sequential ID security vulnerabilities.
